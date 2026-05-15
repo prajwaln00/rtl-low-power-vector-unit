@@ -264,4 +264,4 @@ This project was built as part of a self-directed study programme in RTL and low
 
 **Prajwal Nagaraj**
 MSc Advanced Electrical and Electronics Engineering — Queen Mary University of London (2024)
-nprajwal333@gmail.com | linkedin.com/in/prajwal-nagaraj-4968491a0
+nprajwal333@gmail.com | 
