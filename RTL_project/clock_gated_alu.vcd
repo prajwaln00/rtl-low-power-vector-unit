@@ -1,0 +1,84 @@
+$date
+	Fri May 15 15:52:53 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module clock_gated_alu_tb $end
+$var wire 8 ! result [7:0] $end
+$var reg 8 " a [7:0] $end
+$var reg 8 # b [7:0] $end
+$var reg 1 $ clk $end
+$var reg 1 % enable $end
+$var reg 2 & op [1:0] $end
+$scope module uut $end
+$var wire 8 ' a [7:0] $end
+$var wire 8 ( b [7:0] $end
+$var wire 1 $ clk $end
+$var wire 1 % enable $end
+$var wire 1 ) gated_clk $end
+$var wire 2 * op [1:0] $end
+$var reg 8 + result [7:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx +
+b0 *
+0)
+b101 (
+b1010 '
+b0 &
+1%
+0$
+b101 #
+b1010 "
+bx !
+$end
+#5000
+b1111 !
+b1111 +
+1)
+1$
+#10000
+0)
+0$
+#15000
+1)
+1$
+#20000
+0)
+0$
+0%
+#25000
+1$
+#30000
+0$
+#35000
+1$
+#40000
+0$
+b1 &
+b1 *
+1%
+#45000
+b101 !
+b101 +
+1)
+1$
+#50000
+0)
+0$
+#55000
+1)
+1$
+#60000
+0)
+0$
