@@ -256,7 +256,7 @@ python scripts/power_counter.py
 
 ## Background
 
-This project was built as part of a self-directed study programme in RTL and low-power digital design, complementing formal MSc coursework in VHDL, Verilog, SystemVerilog, IC Design, and Embedded Systems at Queen Mary University of London.
+This project was completed as part of the BTech Electronics and Communication Engineering programme at JSS Science and Technology University (JSSSTU), Mysuru, India, exploring RTL design, low-power techniques, and simulation-driven verification using Verilog, Icarus Verilog, GTKWave, and Python
 
 ---
 
